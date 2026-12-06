@@ -30,22 +30,22 @@
     "@payloadcms/storage-s3": "3.94.2",
     "@payloadcms/translations": "3.94.2",
     "@payloadcms/ui": "3.94.2",
-    "@vercel/functions": "^3.11.4",
+    "@vercel/functions": "^3.12.1",
     "cross-env": "^10.1.0",
     "graphql": "^17.1.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "payload": "3.94.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "eslint": "^10.15.0",
-    "eslint-config-next": "16.4.6",
-    "prettier": "^3.10.1",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "16.5.0",
+    "prettier": "^3.10.2",
     "prettier-plugin-organize-imports": "^4.3.0",
     "typescript": "6.0.3"
   },
